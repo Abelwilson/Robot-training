@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="CalibJ" process="Calib" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v500" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Zone" value="fine" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="CalibL" process="Calib" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v500" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Zone" value="fine" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotJ" process="Spot" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Spot" value="spot1" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotL" process="Spot" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Spot" value="spot1" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotMJ" process="SpotM" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="vmax" />
+      <Argument name="G1" value="spot1" />
+      <Argument name="G2" value="spot1" />
+      <Argument name="InPos" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotML" process="SpotM" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="vmax" />
+      <Argument name="G1" value="spot1" />
+      <Argument name="G2" value="spot1" />
+      <Argument name="InPos" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="MeasureWearL" process="MeasureWear" motionType="Linear">
+    <Template name="Reference">
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Reference" value="" />
+    </Template>
+    <Template name="AfterTipWear">
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipWear" value="" />
+    </Template>
+    <Template name="AfterTipChange">
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipChange" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="IndGunMove">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+      <Argument name="GunPos" value="0" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="IndGunMoveReset">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="SetForce">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Force" value="force1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="Calibrate">
+    <Template name="AfterToolChange">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="ToolChg" value="" />
+    </Template>
+    <Template name="AfterTipChange">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipChg" value="" />
+    </Template>
+    <Template name="AfterTipWear">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipWear" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="ReCalcTCP">
+    <Template name="Reference">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Reference" value="" />
+    </Template>
+    <Template name="AfterTipChange">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipChange" value="" />
+    </Template>
+    <Template name="AfterTipWear">
+      <Argument name="Gun" value="gun1" />
+      <Argument name="TipWear" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>

@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="ArcL" process="Arc" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="Seam" value="" />
+      <Argument name="Weld" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcC" process="Arc" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+      <Argument name="CirPoint" value="" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="Seam" value="" />
+      <Argument name="Weld" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcLEnd" process="ArcEnd" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="Seam" value="" />
+      <Argument name="Weld" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCEnd" process="ArcEnd" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcLStart" process="ArcStart" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="Seam" value="" />
+      <Argument name="Weld" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCStart" process="ArcStart" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+      <Argument name="CirPoint" value="" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="Seam" value="" />
+      <Argument name="Weld" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcMoveJ" process="ArcMove" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcMoveL" process="ArcMove" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcMoveC" process="ArcMove" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcMoveAbsJ" process="ArcMoveAbs" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToJointPos" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcMoveExtJ" process="ArcMoveExt" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToJointPos" type="ToJointPos" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="RecoveryPosReset" />
+  <ActionInstructionDefinition name="RecoveryPosSet" />
+</InstructionDefinitionDocument>

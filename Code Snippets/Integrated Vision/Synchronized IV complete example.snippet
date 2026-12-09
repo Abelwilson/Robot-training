@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>Synchronized IV complete example</Title>
+      <Description>A complete code example of how you could work with IV (synchronized)</Description>
+      <Author>ABB</Author>
+      <SnippetTypes>
+        <SnippetType>Expansion</SnippetType>
+      </SnippetTypes>
+    </Header>
+    <Snippet>
+      <Code Language="RAPID"><![CDATA[!A full code example of how a synchronized camera-robot communication could look like (using IV)
+    PROC IVExampleSynch(VAR cameradev mycamera, string jobName)
+        CONST num TRIGGER_EXTERNAL:=2;
+        VAR num triggerMode;
+        VAR cameratarget myCamTarget;
+        VAR num nrOfResults:= 0;
+        VAR num resultNr:=0;
+        VAR num currentSceneId;
+
+        !//////////////////////////////
+        !///////Init Camera///////////
+        !//////////////////////////////
+        
+        !This part only has to be done once or after changing vision parameters in the job file.
+        CamSetProgramMode mycamera;
+        CamLoadJob mycamera, jobName;
+        CamSetRunMode mycamera;
+
+        !//////////////////////////////
+        !///////TAKE PICTURE(S)////////
+        !//////////////////////////////
+        
+        !Example; take 3 pictures (scenes) and analyse the result from each scene
+        FOR i FROM 1 TO 3 DO
+            CamReqImage mycamera \SceneID:=currentSceneId\AwaitComplete; 
+            
+        !//////////////////////////////
+        !///////ANALYSE RESULT(S)////////
+        !//////////////////////////////
+            nrOfResults := CamNumberOfResults(mycamera, \SceneId:=currentSceneId);
+            
+            resultNr:= 0;
+            
+            WHILE (resultNr < nrOfResults) DO
+                !Get result data (Specified in Output to RAPID)
+                CamGetResult mycamera, myCamTarget, \SceneId:=currentSceneId;
+                resultNr := resultNr + 1;
+            ENDWHILE
+            
+        ENDFOR
+
+    !//////////////////////////////
+    !/////HANDLE COMMON ERRORS/////
+    !//////////////////////////////
+    ERROR
+        
+		! Need correct trigger type if we want to use \awaitComplete option
+		TEST ERRNO
+		    CASE ERR_CAM_REQ_IMAGE:
+		        CamGetParameter mycamera,"Acquisition.Trigger",\NumVar:=triggerMode;
+		        IF (triggerMode<>TRIGGER_EXTERNAL) THEN
+		            !Wrong trigger mode, set the correct trigger when using AwaitComplete.
+		            !(This will only set the trigger source temporary. This parameter could be permanently adjusted from the "Setup Image" menu)
+		            CamSetProgramMode mycamera;
+		            CamSetParameter mycamera,"Acquisition.Trigger",\NumVal:=TRIGGER_EXTERNAL;
+		            CamSetRunMode mycamera;
+		            RETRY;
+		        ENDIF
+		    CASE ERR_CAM_NO_MORE_DATA:
+		        !No more data are found in database. Need to take a new picture.
+		        TRYNEXT;
+		    CASE ERR_CAM_COM_TIMEOUT:
+		        !To prevent CamGetResult to wait forever if camera results are lost.
+		        RETURN;
+		    CASE ERR_CAM_NO_RUNMODE:
+		        !Wrong camera mode could be the case so let us try to switch to runmode and try again.
+		        CamSetRunMode mycamera;
+		        RETRY;
+		    CASE ERR_CAM_BUSY:
+		        Waittime 0.25;
+		        RETRY;
+		    DEFAULT:
+		    	RAISE;
+		ENDTEST
+        
+    ENDPROC]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>

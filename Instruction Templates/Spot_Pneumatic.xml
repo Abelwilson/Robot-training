@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="SpotJ" process="Spot" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Spot" value="spot1" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotL" process="Spot" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Spot" value="spot1" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotMJ" process="SpotM" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="vmax" />
+      <Argument name="G1" value="spot1" />
+      <Argument name="G2" value="spot1" />
+      <Argument name="InPos" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="SpotML" process="SpotM" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="vmax" />
+      <Argument name="G1" value="spot1" />
+      <Argument name="G2" value="spot1" />
+      <Argument name="InPos" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="SetForce">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+      <Argument name="Force" value="force1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="OpenHighLift">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="CloseHighLift">
+    <Template>
+      <Argument name="Gun" value="gun1" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>

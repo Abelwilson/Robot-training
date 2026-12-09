@@ -1,0 +1,38 @@
+# Settings of the robot library. Usually nothing needs to change.
+
+controller:
+  host: http://localhost          # RobotStudio virtual controller on this PC; add :port if it is not 80
+  user: Default User
+  password: robotics
+  task: T_ROB1
+  mechunit: ROB_1
+  remote_dir: $HOME/robot_api     # where setup puts RobotApi.mod on the controller
+
+robot:
+  model: IRB 1200-5/0.9
+  # Joint limits [deg], from the controller configuration
+  joint_limits_deg:
+    - [-170, 170]
+    - [-100, 130]
+    - [-200, 70]
+    - [-270, 270]
+    - [-130, 130]
+    - [-400, 400]
+  # random_joints() only uses this fraction of each joint's range (stays away from the limits)
+  sample_fraction: 0.9
+
+# Speed names for move_and_time(): TCP speed [mm/s]
+speeds: {v100: 100, v200: 200, v500: 500, v1000: 1000, v2000: 2000, v3000: 3000, v5000: 5000, v7000: 7000, vmax: 7000}
+orientation_speed_deg_s: 500
+
+# random_poses(): TCP positions are drawn in this box [mm]; down_cone = tool axis within
+# cone_deg of straight down
+pose_box_mm: {x: [-1000, 1000], y: [-1000, 1000], z: [-400, 1300]}
+cone_deg: 45
+
+# Tools: where the TCP is relative to the flange. trans [mm], rot = quaternion [qw, qx, qy, qz].
+# Add your own tool here and use its name in forward() and reachable().
+tools:
+  tool0: {trans: [0, 0, 0], rot: [1, 0, 0, 0]}          # no tool: TCP = flange
+  # bent tool: 150 mm straight along the flange z axis, then bent 45 deg and 120 mm more
+  bent: {trans: [0, -84.853, 234.853], rot: [0.9238795, 0.3826834, 0, 0]}

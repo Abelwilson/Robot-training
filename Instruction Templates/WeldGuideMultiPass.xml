@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="ArcAdaptL" process="ArcAdapt" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcAdaptC" process="ArcAdapt" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcAdaptLEnd" process="ArcAdaptEnd" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcAdaptCEnd" process="ArcAdaptEnd" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcAdaptLStart" process="ArcAdaptStart" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCalcL" process="ArcCalc" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCalcC" process="ArcCalc" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCalcLEnd" process="ArcCalcEnd" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCalcCEnd" process="ArcCalcEnd" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="ArcCalcLStart" process="ArcCalcStart" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="GrooveWidth" value="0" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="MpLoadPath" />
+  <ActionInstructionDefinition name="MpReadInPath" />
+  <ActionInstructionDefinition name="MpSavePath">
+    <Template>
+      <Argument name="FileName" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="ArcAdaptRepL">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="ArcRepL">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>

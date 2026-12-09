@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="DispL" process="Disp" motionType="Linear">
+    <Template name="Start">
+      <Argument name="ON" value="" />
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <Template name="End">
+      <Argument name="OFF" value="" />
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <Template name="Intermediate">
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="DispC" process="Disp" motionType="Circular">
+    <Template name="Start">
+      <Argument name="ON" value="" />
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <Template name="End">
+      <Argument name="OFF" value="" />
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <Template name="Intermediate">
+      <Argument name="Speed" value="v100" />
+      <Argument name="Bead" value="bead1" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+</InstructionDefinitionDocument>

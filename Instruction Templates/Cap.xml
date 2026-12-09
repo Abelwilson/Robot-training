@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="CapC" process="Cap" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="CapL" process="Cap" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="ICap" />
+  <ActionInstructionDefinition name="InitSuperv" />
+  <ActionInstructionDefinition name="SetupSuperv" />
+  <ActionInstructionDefinition name="RemoveSuperv" />
+  <ActionInstructionDefinition name="CapRefresh">
+    <Template>
+      <Argument name="NoWarning" value="" />
+      <Argument name="MainSpeed" value="" />
+      <Argument name="MainWeave" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="CapWeaveSync">
+    <Template>
+      <Argument name="Reset" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="CapCondSetDO" />
+  <ActionInstructionDefinition name="CapAPTrSetup" />
+  <ActionInstructionDefinition name="CapLATrSetup">
+    <Template>
+      <Argument name="WarnMaxCorr" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="CapSensorScan">
+    <Template>
+      <Argument name="Reset" value="" />
+      <Argument name="Inverted" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>

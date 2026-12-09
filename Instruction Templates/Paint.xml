@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="PaintC" process="Paint" motionType="Circular" useBrush="True">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="PaintL" process="Paint" motionType="Linear" useBrush="True">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="PaintLDO" process="PaintDO" motionType="Linear" useBrush="True">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="SetBrush">
+    <Template name="X">
+      <Argument name="BrushNumber" value="1" />
+      <Argument name="X" value="100" />
+    </Template>
+    <Template name="Y">
+      <Argument name="BrushNumber" value="1" />
+      <Argument name="Y" value="100" />
+    </Template>
+    <Template name="Z">
+      <Argument name="BrushNumber" value="1" />
+      <Argument name="Z" value="100" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>

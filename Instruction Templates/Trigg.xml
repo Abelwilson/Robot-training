@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="TriggC" process="Trigg" motionType="Circular">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="CirPoint" type="CirPoint" />
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="TriggJ" process="Trigg" motionType="Joint">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="TriggL" process="Trigg" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <MoveInstructionDefinition name="TriggLIOs" process="TriggLIOs" motionType="Linear">
+    <Template>
+      <Argument name="Speed" value="v1000" />
+      <Argument name="Zone" value="z10" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="TriggCheckIO">
+    <Template>
+      <Argument name="Distance" value="100" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggInt">
+    <Template>
+      <Argument name="Distance" value="100" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggRampAO">
+    <Template>
+      <Argument name="Distance" value="10" />
+      <Argument name="Start" value="" />
+      <Argument name="EquipLag" value="0.1" />
+      <Argument name="SetValue" value="1" />
+      <Argument name="RampLength" value="1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggEquip">
+    <Template>
+      <Argument name="Distance" value="10" />
+      <Argument name="Start" value="" />
+      <Argument name="SetValue" value="1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggIO">
+    <Template>
+      <Argument name="Distance" value="100" />
+      <Argument name="Start" value="" />
+      <Argument name="SetValue" value="1" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggSpeed">
+    <Template>
+      <Argument name="Distance" value="100" />
+      <Argument name="Start" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="TriggStopProc" />
+</InstructionDefinitionDocument>

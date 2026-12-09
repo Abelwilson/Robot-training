@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="MovePnP" process="MovePnP" motionType="Joint">
+    <Template>
+      <Argument name="v_user" value="v1000" />
+      <Argument name="zone_user" value="z10" />
+      <Argument name="ToPoint" value="" />
+      <Argument name="tool_user" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="ToPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+</InstructionDefinitionDocument>

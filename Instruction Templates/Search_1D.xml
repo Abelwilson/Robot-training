@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <MoveInstructionDefinition name="Search_1D" process="Search_1D" motionType="Linear">
+    <Template>
+      <Argument name="Result" value="peSearchResult" />
+      <Argument name="Speed" value="v100" />
+      <Argument name="StartPoint" value="" />
+      <Argument name="SearchPoint" value="" />
+      <Argument name="Tool" value="" />
+      <Argument name="WObj" value="" />
+    </Template>
+    <ParameterMapping>
+      <Parameter name="SearchStop" type="None" />
+      <Parameter name="StartPoint" type="ViaPoint" />
+      <Parameter name="SearchPoint" type="ToPoint" />
+    </ParameterMapping>
+  </MoveInstructionDefinition>
+  <ActionInstructionDefinition name="ActSmarTac" />
+  <ActionInstructionDefinition name="DeActSmarTac" />
+</InstructionDefinitionDocument>

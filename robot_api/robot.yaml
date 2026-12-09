@@ -1,0 +1,35 @@
+# Measured on the controller by robot_api (setup or describe). Do not edit.
+model: IRB 1200-5/0.9 Type B
+joint_limits_deg:
+- - -170.0
+  - 170.0
+- - -100.0
+  - 130.0
+- - -200.0
+  - 70.0
+- - -270.0
+  - 270.0
+- - -130.0
+  - 130.0
+- - -400.0
+  - 400.0
+joint_limits_from: controller
+wrist_offset_mm: 82.0
+shoulder_mm:
+  x: 0.0
+  z: 399.1
+wrist_range_mm:
+- 205
+- 901
+pose_box_mm:
+  x:
+  - -1000
+  - 1000
+  y:
+  - -1000
+  - 1000
+  z:
+  - -400
+  - 1300
+parallel_arm: false
+base_frame_moved: false

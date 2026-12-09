@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstructionDefinitionDocument>
+  <ActionInstructionDefinition name="WZBoxDef">
+    <Template>
+      <Argument name="Inside" value="" />
+      <Argument name="LowPoint" value="[0, 0, 0]" />
+      <Argument name="HighPoint" value="[0, 0, 0]" />
+      <Argument name="Shape" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZCylDef">
+    <Template>
+      <Argument name="Inside" value="" />
+      <Argument name="CentrePoint" value="[0, 0, 0]" />
+      <Argument name="Radius" value="0" />
+      <Argument name="Height" value="0" />
+      <Argument name="Shape" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZDisable">
+    <Template>
+      <Argument name="WorldZone" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZDOSet">
+    <Template>
+      <Argument name="Temp" value="" />
+      <Argument name="Inside" value="" />
+      <Argument name="WorldZone" value="" />
+      <Argument name="Shape" value="" />
+      <Argument name="Signal" value="" />
+      <Argument name="SetValue" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZEnable">
+    <Template>
+      <Argument name="WorldZone" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZFree">
+    <Template>
+      <Argument name="WorldZone" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZLimSup">
+    <Template>
+      <Argument name="Temp" value="" />
+      <Argument name="WorldZone" value="" />
+      <Argument name="Shape" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+  <ActionInstructionDefinition name="WZSphDef">
+    <Template>
+      <Argument name="Inside" value="" />
+      <Argument name="CentrePoint" value="[0, 0, 0]" />
+      <Argument name="Radius" value="0" />
+      <Argument name="Shape" value="" />
+    </Template>
+  </ActionInstructionDefinition>
+</InstructionDefinitionDocument>
